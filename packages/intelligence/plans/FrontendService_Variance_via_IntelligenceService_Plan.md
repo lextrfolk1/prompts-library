@@ -225,7 +225,7 @@ TASK: Re-route frontend-service's Workbench Variance "Explain Variance" API call
 same paths after the prefix, same bodies, query params and response handling.
 
 REPO: lextr/typescript/frontend-service (change only this repo)
-SPEC: utils/prompts-library/Lextr_Intelligence_Final_Package/plan/FrontendService_Variance_via_IntelligenceService_Plan.md
+SPEC: prompts-library/packages/intelligence/plans/FrontendService_Variance_via_IntelligenceService_Plan.md
       (§3 prerequisites, §5 identity, §6 Phase 1)
 REFERENCE (read-only): lextrai/intelligence-ui/src/features/variance/varianceApiClient.ts
 
@@ -299,7 +299,7 @@ PRECONDITION: Phase 1 is implemented (SERVICE_PREFIX.INTELLIGENCE, intelligenceI
 intelligenceVarianceApi.ts, API_ENDPOINTS.INTELLIGENCE_VARIANCE exist). If not, do Phase 1 first.
 
 REPO: lextr/typescript/frontend-service (change only this repo)
-SPEC: utils/prompts-library/Lextr_Intelligence_Final_Package/plan/FrontendService_Variance_via_IntelligenceService_Plan.md
+SPEC: prompts-library/packages/intelligence/plans/FrontendService_Variance_via_IntelligenceService_Plan.md
       (§4 problems P1-P3, §7 Phase 2; follow it exactly)
 REFERENCE (read-only): lextrai/intelligence-ui/src/features/variance/
     varianceApiClient.ts, varianceConsoleStore.ts, components/VarianceExplanationDrawer.tsx

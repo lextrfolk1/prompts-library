@@ -376,7 +376,7 @@ intelligence-ui does. The copilot returns checks and node-anchored patches; acce
 editor graph only. Core keeps save, versioning and the maker-checker workflow.
 
 REPO: lextr/typescript/frontend-service only. Branch feature/rules-logic-assist from local main. No commit/push.
-SPEC: utils/prompts-library/Lextr_Intelligence_Final_Package/plan/FrontendService_Rules_Logic_Assist_via_IntelligenceService_Plan.md §2, §4
+SPEC: prompts-library/packages/intelligence/plans/FrontendService_Rules_Logic_Assist_via_IntelligenceService_Plan.md §2, §4
 REFERENCE (read-only): lextrai/intelligence-ui/src/features/rules/ (types, renderModel, panelModel, draftModel,
   rulesApi, components/useRulesWorkspace, {Understand,Build,Check,Compare}Tab, RulesAssistWorkspace);
   lexie-ai/lexie_ai/adapter/rules_ops.py (parse_filter, translate_rule). Do NOT port RulePicker, CoreRuleForm,
@@ -488,7 +488,7 @@ TASK: Split UC11's catalog by job in lexie-ai. Check and Review keep the attribu
 semantic-service exposes on the rule's ds.* objects; the drafter gets only rules-eligible AND AI-exposed attributes.
 
 REPO: lextrai/lexie-ai (change only this repo)
-SPEC: utils/prompts-library/Lextr_Intelligence_Final_Package/plan/FrontendService_Rules_Logic_Assist_via_IntelligenceService_Plan.md §5
+SPEC: prompts-library/packages/intelligence/plans/FrontendService_Rules_Logic_Assist_via_IntelligenceService_Plan.md §5
 
 STEPS
 1. lexie_ai/adapter/rules_semantic.py: add dataset_catalog(client_id, rule, limit=200) -> {"attributes": {...}, "truncated": bool},

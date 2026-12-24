@@ -212,7 +212,7 @@ sections, order, states, behaviour and wording, calling intelligence-ui's APIs t
 intelligence-service. Styling follows frontend-service (MUI + theme), NOT intelligence-ui.
 
 REPO: lextr/typescript/frontend-service (change only this repo)
-SPEC: utils/prompts-library/Lextr_Intelligence_Final_Package/plan/FrontendService_Analytical_Assist_via_IntelligenceService_Plan.md
+SPEC: prompts-library/packages/intelligence/plans/FrontendService_Analytical_Assist_via_IntelligenceService_Plan.md
       (§3 contract, §4 gaps, §6 screen, §7 styling, §8 change list; follow it exactly)
 REFERENCE (read-only): lextrai/intelligence-ui/src/features/analytical/
    components/AnalyticalWorkspace.tsx, AnalyticalFindBuild.tsx, AnalyticalRefineBuild.tsx,

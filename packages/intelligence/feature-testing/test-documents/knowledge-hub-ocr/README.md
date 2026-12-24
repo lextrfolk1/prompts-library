@@ -16,7 +16,7 @@ Last verified 2026-10-03 on lexie-ai with docling 2.132.0 and rapidocr 3.9.2, ag
 
 ```bash
 cd /Users/tejal/codebase/lextrai/lexie-ai
-T=/Users/tejal/codebase/utils/prompts-library/Lextr_Intelligence_Final_Package/feature-testing/test-documents/knowledge-hub-ocr
+T=packages/intelligence/feature-testing/test-documents/knowledge-hub-ocr
 PYTHONPATH=. DOCLING_ARTIFACTS_PATH=$HOME/models/docling DOCLING_PDF_BACKEND=pypdfium2 \
   venv/bin/python $T/run_ocr.py $T/scanned.png $T/scanned.pdf $T/mixed.pdf
 ```

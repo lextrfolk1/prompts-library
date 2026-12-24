@@ -92,7 +92,7 @@ real values; anything without a real source stays "not recorded".
 
 REPOS: Phase A lextrai/lexie-ai, lextrai/intelligence-service, lextrai/intelligence-ui;
        Phase B lextr/typescript/frontend-service
-SPEC: utils/prompts-library/Lextr_Intelligence_Final_Package/plan/Analytical_Assist_Pending_Backend_Prompts.md
+SPEC: prompts-library/packages/intelligence/plans/Analytical_Assist_Pending_Backend_Prompts.md
       (§1 R1, R2, R6; §3 shared rules)
 PROTOTYPE (wording only): files/Lextr_Intelligence_UI_v1.38.0_FINAL.jsx AnalyticalMatch (:3103-3215)
 

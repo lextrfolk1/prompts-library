@@ -119,7 +119,7 @@ calling intelligence-service exactly as intelligence-ui does. Do NOT replace the
 rules-service impacted-lines grid. This is an addition.
 
 REPO: lextr/typescript/frontend-service (change only this repo)
-SPEC: utils/prompts-library/Lextr_Intelligence_Final_Package/plan/FrontendService_Impact_Analysis_via_IntelligenceService_Plan.md
+SPEC: prompts-library/packages/intelligence/plans/FrontendService_Impact_Analysis_via_IntelligenceService_Plan.md
 REFERENCE (read-only): lextrai/intelligence-ui/src/features/impact/ (impactApi.ts, types.ts,
   components/ImpactWorkspace.tsx, components/ImpactSubjectGrid.tsx, renderModel.ts)
 

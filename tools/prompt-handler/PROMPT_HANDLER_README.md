@@ -1,6 +1,6 @@
 # Prompt Handler Utility
 
-Reads `Lextr_Intelligence_Manifest_v8.jsx`, extracts all sub-task work prompts from the embedded MANIFEST, organises them into a wave-ordered folder structure, and tracks which prompts an AI agent has already applied — so work can be resumed at any time.
+Reads a manifest JSX file (such as `packages/intelligence/Lextr_Intelligence_Manifest_v1.38.0_FINAL.jsx`), extracts all sub-task work prompts from the embedded MANIFEST, organises them into a wave-ordered folder structure, and tracks which prompts an AI agent has already applied — so work can be resumed at any time.
 
 ## Prerequisites
 
@@ -9,24 +9,26 @@ Reads `Lextr_Intelligence_Manifest_v8.jsx`, extracts all sub-task work prompts f
 
 ## Quick Start
 
+Run from the repository root (or inside `tools/prompt-handler/`):
+
 ```bash
 # 1. Verify the manifest was parsed correctly
-node prompt-handler.js --validate
+node tools/prompt-handler/prompt-handler.js --file packages/intelligence/Lextr_Intelligence_Manifest_v1.38.0_FINAL.jsx --validate
 
 # 2. See the full ordered list of prompts
-node prompt-handler.js --flow
+node tools/prompt-handler/prompt-handler.js --file packages/intelligence/Lextr_Intelligence_Manifest_v1.38.0_FINAL.jsx --flow
 
 # 3. Generate all prompt files to disk
-node prompt-handler.js --generate
+node tools/prompt-handler/prompt-handler.js --file packages/intelligence/Lextr_Intelligence_Manifest_v1.38.0_FINAL.jsx --generate
 
 # 4. Open the first prompt and paste into your AI agent
 cat prompts/wave-01/001_LP-01_SQL_*.md
 
 # 5. Mark it as applied
-node prompt-handler.js --mark-applied 001
+node tools/prompt-handler/prompt-handler.js --mark-applied 001
 
 # 6. See what's next
-node prompt-handler.js --resume
+node tools/prompt-handler/prompt-handler.js --resume
 ```
 
 ---
