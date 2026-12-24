@@ -15,7 +15,7 @@ observability probes, localisation plumbing, design documents and test harnesses
 ## Start here
 
 ```bash
-cd /Users/tejal/codebase/utils/prompts-library/Lextr_Intelligence_Final_Package/feature-testing
+cd packages/intelligence/feature-testing
 python3 run_feature_tests.py serve        # the testing page: opens http://127.0.0.1:8765
 ```
 

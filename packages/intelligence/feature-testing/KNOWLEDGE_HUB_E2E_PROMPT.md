@@ -30,7 +30,7 @@ You are testing the **Knowledge Hub** of Lextr Intelligence end to end, on the l
 
 ## Test data
 
-- OCR documents, with expected results in their README: `/Users/tejal/codebase/utils/prompts-library/Lextr_Intelligence_Final_Package/feature-testing/test-documents/knowledge-hub-ocr/`
+- OCR documents, with expected results in their README: `packages/intelligence/feature-testing/test-documents/knowledge-hub-ocr/`
   - `scanned.png`, `scanned.pdf`: one scanned page; the Securities row has a deliberate arithmetic error (`120 + 10` printed as `135`)
   - `mixed.pdf`: page 1 is a real text layer, page 2 is the scan
 - Generate the rest in your scratchpad with the lexie-ai venv (`/Users/tejal/codebase/lextrai/lexie-ai/venv/bin/python`, which has python-docx):
@@ -90,7 +90,7 @@ Run them in order. For each, record the HTTP status, the key response fields, an
 ## Finish
 
 1. Archive every remaining `E2E` document you created.
-2. Write the report to `/Users/tejal/codebase/utils/prompts-library/Lextr_Intelligence_Final_Package/feature-testing/results/kh-e2e-<YYYYMMDD-HHMM>.md`:
+2. Write the report to `packages/intelligence/feature-testing/results/kh-e2e-<YYYYMMDD-HHMM>.md`:
    - a summary line: N pass / N fail / N blocked;
    - a table: case | what was done | expected | actual (status code + key fields) | result;
    - for each FAIL: a short evidence excerpt and a hypothesis pointing to `file:line`;

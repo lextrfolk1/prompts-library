@@ -7,4 +7,5 @@ target/
 prompt_compare/
 .vscode/
 /prompts/
-!Lextr_Intelligence_Final_Package/prompts/**
+!packages/intelligence/prompts/**
+!packages/semantic-layer-delta/prompts/**
